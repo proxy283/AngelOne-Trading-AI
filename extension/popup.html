@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 220px;
+      font-family: Arial, sans-serif;
+      padding: 10px;
+      margin: 0;
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    h3 {
+      font-size: 1rem;
+      margin-top: 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      padding-bottom: 6px;
+      color: #3b82f6;
+    }
+    .status-box {
+      background: rgba(255,255,255,0.05);
+      border-radius: 4px;
+      padding: 8px;
+      font-size: 0.85rem;
+    }
+    .signal {
+      font-weight: bold;
+      color: #22c55e;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <h3>Angel One Trading AI</h3>
+  <div class="status-box">
+    <div>Live Terminal: <span style="color:#3b82f6;">Connected</span></div>
+    <div>Current Signal:</div>
+    <div class="signal" id="active-signal">STRONG BUY (LTP < 150)</div>
+  </div>
+</body>
+</html>

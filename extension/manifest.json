@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Angel One Trading Suggestion AI",
+  "version": "1.0.0",
+  "description": "Captured live trades indicator extension for Angel One Demat dashboards.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "https://*.angelone.in/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.angelone.in/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
